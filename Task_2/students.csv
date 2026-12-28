@@ -1,7 +1,9 @@
 Name,Age,Marks
-Amit,20,75
-Rahul,21,82
-Priya,19,90
-Neha,22,68
-Rohan,20,85
-Karan,23,78
+Amit,20.0,75.0
+Rahul,21.0,82.0
+Priya,19.0,90.0
+Neha,22.0,68.0
+Rohan,20.0,85.0
+Karan,23.0,78.0
+Sneha,,88.0
+,24.0,
